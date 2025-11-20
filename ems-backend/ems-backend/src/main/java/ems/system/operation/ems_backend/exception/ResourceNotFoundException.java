@@ -1,0 +1,9 @@
+package ems.system.operation.ems_backend.exception;
+
+public class ResourceNotFoundException extends RuntimeException
+{
+    public ResourceNotFoundException(String message)
+    {
+        super(message);
+    }
+}
